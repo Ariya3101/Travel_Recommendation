@@ -1,0 +1,301 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f8;
+    color: #333;
+}
+
+/* NAVIGATION BAR */
+
+header {
+    background-color: #123c50;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #ffd166;
+}
+
+/* HOME SECTION */
+
+.hero {
+    min-height: 480px;
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-content {
+    color: white;
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #ff9f1c;
+    color: #222;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.hero-btn:hover {
+    background-color: #ffd166;
+}
+
+/* SEARCH SECTION */
+
+.search-section {
+    text-align: center;
+    padding: 45px 20px 20px;
+}
+
+.search-section h2 {
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.search-box input {
+    width: 350px;
+    max-width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+button {
+    background-color: #147d92;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #0d5365;
+}
+
+.reset-btn {
+    background-color: #555;
+}
+
+#searchMessage,
+#formMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* RECOMMENDATIONS */
+
+.recommendations {
+    padding: 35px 8%;
+}
+
+.recommendations > h2 {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.category-section {
+    margin-bottom: 45px;
+}
+
+.category-section h3 {
+    color: #123c50;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h4 {
+    color: #123c50;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+/* ABOUT US */
+
+.about-section {
+    background-color: #e1f0f2;
+    padding: 65px 12%;
+    text-align: center;
+}
+
+.about-section h2,
+.contact-section h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #123c50;
+}
+
+.about-section h3 {
+    margin-top: 25px;
+    margin-bottom: 8px;
+    color: #147d92;
+}
+
+.about-section p {
+    max-width: 850px;
+    margin: 10px auto;
+}
+
+/* CONTACT US */
+
+.contact-section {
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.contact-section form {
+    max-width: 550px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-section input,
+.contact-section textarea {
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    width: 100%;
+}
+
+.contact-section textarea {
+    resize: vertical;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #123c50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .recommendations {
+        padding: 30px 5%;
+    }
+}

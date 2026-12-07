@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer | Discover the World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Travel Explorer</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Explore the World with Us!</h1>
+            <p>
+                Discover beautiful beaches, amazing temples,
+                and wonderful countries around the world.
+                Find your next travel destination with us!
+            </p>
+
+            <a href="#recommendations" class="hero-btn">
+                Explore Destinations
+            </a>
+        </div>
+    </section>
+
+    <!-- SEARCH SECTION -->
+    <section class="search-section">
+        <h2>Find Your Perfect Destination</h2>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search beaches, temples or countries..."
+            >
+
+            <button onclick="searchRecommendations()">
+                Search
+            </button>
+
+            <button onclick="resetRecommendations()" class="reset-btn">
+                Reset
+            </button>
+        </div>
+
+        <p id="searchMessage"></p>
+    </section>
+
+    <!-- RECOMMENDATIONS SECTION -->
+    <section id="recommendations" class="recommendations">
+
+        <h2>Our Travel Recommendations</h2>
+
+        <!-- BEACHES -->
+        <div class="category-section">
+            <h3>Beautiful Beaches</h3>
+
+            <div class="card-container">
+
+                <div class="card" data-category="beach beaches maldives">
+                    <img
+                        src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800"
+                        alt="Maldives Beach"
+                    >
+                    <div class="card-content">
+                        <h4>Maldives Beach</h4>
+                        <p>
+                            Experience crystal-clear water,
+                            white sandy beaches and beautiful islands.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card" data-category="beach beaches bali indonesia">
+                    <img
+                        src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800"
+                        alt="Bali Beach"
+                    >
+                    <div class="card-content">
+                        <h4>Bali Beach</h4>
+                        <p>
+                            Enjoy tropical scenery, relaxing beaches
+                            and unforgettable sunsets.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- TEMPLES -->
+        <div class="category-section">
+            <h3>Historic Temples</h3>
+
+            <div class="card-container">
+
+                <div class="card" data-category="temple temples india angkor">
+                    <img
+                        src="https://images.unsplash.com/photo-1606293926075-69a00dbfde81?w=800"
+                        alt="Angkor Wat Temple"
+                    >
+                    <div class="card-content">
+                        <h4>Angkor Wat</h4>
+                        <p>
+                            Explore the magnificent temple architecture
+                            and history of Cambodia.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card" data-category="temple temples india meenakshi">
+                    <img
+                        src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800"
+                        alt="Indian Temple"
+                    >
+                    <div class="card-content">
+                        <h4>Indian Temples</h4>
+                        <p>
+                            Discover traditional architecture,
+                            culture and spiritual heritage.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- COUNTRIES -->
+        <div class="category-section">
+            <h3>Explore Countries</h3>
+
+            <div class="card-container">
+
+                <div class="card" data-category="country countries switzerland europe">
+                    <img
+                        src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800"
+                        alt="Switzerland"
+                    >
+                    <div class="card-content">
+                        <h4>Switzerland</h4>
+                        <p>
+                            Enjoy breathtaking mountains,
+                            beautiful lakes and scenic landscapes.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card" data-category="country countries japan asia">
+                    <img
+                        src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800"
+                        alt="Japan"
+                    >
+                    <div class="card-content">
+                        <h4>Japan</h4>
+                        <p>
+                            Experience Japanese culture,
+                            modern cities and beautiful traditions.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="about-section">
+
+        <h2>About Us</h2>
+
+        <p>
+            Welcome to Travel Explorer, your travel inspiration
+            platform for discovering amazing destinations around
+            the world.
+        </p>
+
+        <p>
+            Our mission is to help travellers explore beautiful
+            beaches, historic temples and fascinating countries
+            through simple and accessible recommendations.
+        </p>
+
+        <h3>Our Mission</h3>
+        <p>
+            To make discovering travel destinations easier,
+            more enjoyable and accessible for everyone.
+        </p>
+
+        <h3>Why Choose Us?</h3>
+        <p>
+            We provide destination ideas, useful descriptions
+            and visual recommendations to help you plan
+            your next adventure.
+        </p>
+
+    </section>
+
+    <!-- CONTACT US SECTION -->
+    <section id="contact" class="contact-section">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Have questions or suggestions?
+            Send us a message using the form below.
+        </p>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Enter your message"
+                rows="5"
+                required
+            ></textarea>
+
+            <button type="submit">Submit Message</button>
+
+        </form>
+
+        <p id="formMessage"></p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Travel Explorer. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
